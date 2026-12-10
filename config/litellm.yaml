@@ -1,0 +1,18 @@
+model_list:
+  - model_name: llama-local
+    litellm_params:
+      model: ollama_chat/llama3.2:latest
+      api_base: http://host.docker.internal:11434
+
+  - model_name: qwen-7b-local
+    litellm_params:
+      model: ollama_chat/qwen2.5:7b
+      api_base: http://host.docker.internal:11434
+
+  - model_name: qwen-14b-local
+    litellm_params:
+      model: ollama_chat/qwen2.5:14b
+      api_base: http://host.docker.internal:11434
+
+general_settings:
+  master_key: os.environ/LITELLM_MASTER_KEY
